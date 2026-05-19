@@ -1,0 +1,51 @@
+{
+  "originHash" : "de18f636032c511484502d3f3a834df676583ef13fb36b0039656b0b60986994",
+  "pins" : [
+    {
+      "identity" : "filetype",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/velocityzen/FileType",
+      "state" : {
+        "branch" : "master",
+        "revision" : "19c42ca6fb655f1a0ca2d88991e7159c8f6b75f9"
+      }
+    },
+    {
+      "identity" : "fp-swift",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/velocityzen/fp-swift",
+      "state" : {
+        "branch" : "main",
+        "revision" : "bb67050d48fdbf8b407577838a76ad1e84436b96"
+      }
+    },
+    {
+      "identity" : "fp-swift-bracket",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/velocityzen/fp-swift-bracket",
+      "state" : {
+        "branch" : "main",
+        "revision" : "79c585fc2281a31668598f3cf40e962c33a733b2"
+      }
+    },
+    {
+      "identity" : "fp-swift-pipe",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/velocityzen/fp-swift-pipe",
+      "state" : {
+        "branch" : "main",
+        "revision" : "1f8b0265b022fccf6dc4ca0726b3afc4188f7881"
+      }
+    },
+    {
+      "identity" : "swift-argument-parser",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/apple/swift-argument-parser",
+      "state" : {
+        "revision" : "626b5b7b2f45e1b0b1c6f4a309296d1d21d7311b",
+        "version" : "1.7.1"
+      }
+    }
+  ],
+  "version" : 3
+}
